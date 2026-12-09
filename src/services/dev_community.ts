@@ -88,7 +88,7 @@ export async function fetch_dev_community(target: SiteTarget, general_timeout_ms
           author_url: `https://dev.to/${article.user.username}`,
           author_icon_url: article.user.profile_image,
           description: article.description,
-          thumbnail_url: article.cover_image || "",
+          thumbnail_url: article.cover_image || undefined,
           post_date: new Date(article.published_at),
           update_date: new Date(article.edited_at || article.published_at)
         });

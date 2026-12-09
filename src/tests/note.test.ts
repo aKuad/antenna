@@ -91,7 +91,7 @@ Deno.test(async function test_note(t) {
         author_url: "https://note.com/akuad",
         author_icon_url: "https://assets.st-note.com/production/uploads/images/185187420/profile_5f33ee3bcc9db14dcf4405cb9e7437f4.png?fit=bounds&format=jpeg&quality=85&width=330",
         description: "enum でアレコレするやつで問題発生#22 にて、C の enum と struct を応用して、ビット単位でやりくりするやつを紹介しました。早速これを実装して、とテストしていましたら･･･？ uint8_t test_input_max[3] = { 0b00100001, 0b11111111, DMX_VALUE_MAX };//                    lane_on bi",
-        thumbnail_url: "",
+        thumbnail_url: undefined,
         post_date: new Date("2026-09-27T13:47:56.000Z"),
         update_date: new Date("2026-09-27T13:47:56.000Z"),
       }],

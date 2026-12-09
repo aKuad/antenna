@@ -85,7 +85,7 @@ export async function fetch_qiita(target: SiteTarget, general_timeout_ms?: numbe
           author_url: `https://qiita.com/${article.user.id}`,
           author_icon_url: article.user.profile_image_url,
           description: article.body.replaceAll(/\n+/g, " ").slice(0, 200),  // First part of raw body as description
-          thumbnail_url: "",
+          thumbnail_url: undefined,
           post_date: new Date(article.created_at),
           update_date: new Date(article.updated_at)
         });
