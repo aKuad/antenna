@@ -52,7 +52,7 @@ Deno.test(async function test_dev_community(t) {
       author_url: "https://dev.to/akuad",
       author_icon_url: "https://media2.dev.to/dynamic/image/width=640,height=640,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Fuser%2Fprofile_image%2F1258090%2Fb2174e7c-3162-41a5-880a-208e454617eb.png",
       description: "Sample on official doc available   Official documentation suggests example workflow of using...",
-      thumbnail_url: "",
+      thumbnail_url: undefined,
       post_date: new Date("2025-12-30T13:56:50Z"),
       update_date: new Date("2025-12-30T13:56:50Z")
       },
@@ -65,7 +65,7 @@ Deno.test(async function test_dev_community(t) {
         author_url: "https://dev.to/akuad",
         author_icon_url: "https://media2.dev.to/dynamic/image/width=640,height=640,fit=cover,gravity=auto,format=auto/https%3A%2F%2Fdev-to-uploads.s3.us-east-2.amazonaws.com%2Fuploads%2Fuser%2Fprofile_image%2F1258090%2Fb2174e7c-3162-41a5-880a-208e454617eb.png",
         description: "JavaScript version:         Alternative of 'for' in JavaScript                                       ...",
-        thumbnail_url: "",
+        thumbnail_url: undefined,
         post_date: new Date("2025-06-28T02:38:26Z"),
         update_date: new Date("2026-09-26T01:40:52Z")
       },

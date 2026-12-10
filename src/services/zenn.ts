@@ -76,8 +76,8 @@ export async function fetch_zenn(target: SiteTarget, general_timeout_ms?: number
           author_name: article.user.name,
           author_url: `https://zenn.dev/${article.user.username}`,
           author_icon_url: article.user.avatar_small_url,
-          description: "",
-          thumbnail_url: "",
+          description: undefined,
+          thumbnail_url: undefined,
           post_date: new Date(article.published_at),
           update_date: new Date(article.body_updated_at)
         });
